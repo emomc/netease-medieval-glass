@@ -1,0 +1,32 @@
+{
+    "format_version":  "1.20.10",
+    "minecraft:recipe_shapeless":  {
+                                       "description":  {
+                                                           "identifier":  "emomcemczhshjbl:pickaxe_leaded_glass_pane"
+                                                       },
+                                       "tags":  [
+                                                    "crafting_table"
+                                                ],
+                                       "group":  "leaded_colored_glass",
+                                       "unlock":  [
+                                                      {
+                                                          "item":  "emomcemczhshjbl:leaded_glass_pane"
+                                                      },
+                                                      {
+                                                          "item":  "minecraft:golden_pickaxe"
+                                                      }
+                                                  ],
+                                       "ingredients":  [
+                                                           {
+                                                               "item":  "emomcemczhshjbl:leaded_glass_pane"
+                                                           },
+                                                           {
+                                                               "item":  "minecraft:golden_pickaxe"
+                                                           }
+                                                       ],
+                                       "result":  {
+                                                      "item":  "emomcemczhshjbl:pickaxe_leaded_glass_pane",
+                                                      "count":  1
+                                                  }
+                                   }
+}

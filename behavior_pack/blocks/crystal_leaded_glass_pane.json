@@ -1,0 +1,215 @@
+{
+    "format_version":  "1.21.40",
+    "minecraft:block":  {
+                            "description":  {
+                                                "identifier":  "emomcemczhshjbl:crystal_leaded_glass_pane",
+                                                "menu_category":  {
+                                                                      "category":  "construction",
+                                                                      "group":  "itemGroup.name.glassPane"
+                                                                  },
+                                                "traits":  {
+                                                               "minecraft:placement_direction":  {
+                                                                                                     "enabled_states":  [
+                                                                                                                            "minecraft:cardinal_direction"
+                                                                                                                        ]
+                                                                                                 }
+                                                           },
+                                                "states":  {
+                                                               "emomcemczhshjbl:ctm_index":  [
+                                                                                                 0,
+                                                                                                 1,
+                                                                                                 2,
+                                                                                                 3
+                                                                                             ]
+                                                           }
+                                            },
+                            "components":  {
+                                               "minecraft:geometry":  "geometry.emomcemczhshjbl.medieval_glass_pane",
+                                               "minecraft:material_instances":  {
+                                                                                    "*":  {
+                                                                                              "texture":  "mg_crystal_leaded_glass_pane_ctm_0",
+                                                                                              "render_method":  "blend",
+                                                                                              "face_dimming":  false,
+                                                                                              "ambient_occlusion":  false
+                                                                                          }
+                                                                                },
+                                               "minecraft:collision_box":  {
+                                                                               "origin":  [
+                                                                                              -8,
+                                                                                              0,
+                                                                                              -1
+                                                                                          ],
+                                                                               "size":  [
+                                                                                            16,
+                                                                                            16,
+                                                                                            2
+                                                                                        ]
+                                                                           },
+                                               "minecraft:selection_box":  {
+                                                                               "origin":  [
+                                                                                              -8,
+                                                                                              0,
+                                                                                              -1
+                                                                                          ],
+                                                                               "size":  [
+                                                                                            16,
+                                                                                            16,
+                                                                                            2
+                                                                                        ]
+                                                                           },
+                                               "minecraft:destructible_by_mining":  {
+                                                                                        "seconds_to_destroy":  0.6
+                                                                                    },
+                                               "minecraft:destructible_by_explosion":  {
+                                                                                           "explosion_resistance":  0.3
+                                                                                       },
+                                               "minecraft:light_dampening":  0,
+                                               "minecraft:friction":  0.6,
+                                               "minecraft:loot":  "loot_tables/blocks/crystal_leaded_glass_pane.json",
+                                               "netease:listen_block_remove":  {
+                                                                                   "value":  true
+                                                                               },
+                                               "netease:neighborchanged_sendto_script":  {
+                                                                                             "value":  true
+                                                                                         }
+                                           },
+                            "permutations":  [
+                                                 {
+                                                     "condition":  "q.block_state(\u0027minecraft:cardinal_direction\u0027) == \u0027south\u0027",
+                                                     "components":  {
+                                                                        "minecraft:transformation":  {
+                                                                                                         "rotation":  [
+                                                                                                                          0,
+                                                                                                                          0,
+                                                                                                                          0
+                                                                                                                      ]
+                                                                                                     }
+                                                                    }
+                                                 },
+                                                 {
+                                                     "condition":  "q.block_state(\u0027minecraft:cardinal_direction\u0027) == \u0027north\u0027",
+                                                     "components":  {
+                                                                        "minecraft:transformation":  {
+                                                                                                         "rotation":  [
+                                                                                                                          0,
+                                                                                                                          180,
+                                                                                                                          0
+                                                                                                                      ]
+                                                                                                     }
+                                                                    }
+                                                 },
+                                                 {
+                                                     "condition":  "q.block_state(\u0027minecraft:cardinal_direction\u0027) == \u0027west\u0027",
+                                                     "components":  {
+                                                                        "minecraft:transformation":  {
+                                                                                                         "rotation":  [
+                                                                                                                          0,
+                                                                                                                          270,
+                                                                                                                          0
+                                                                                                                      ]
+                                                                                                     }
+                                                                    }
+                                                 },
+                                                 {
+                                                     "condition":  "q.block_state(\u0027minecraft:cardinal_direction\u0027) == \u0027east\u0027",
+                                                     "components":  {
+                                                                        "minecraft:transformation":  {
+                                                                                                         "rotation":  [
+                                                                                                                          0,
+                                                                                                                          90,
+                                                                                                                          0
+                                                                                                                      ]
+                                                                                                     }
+                                                                    }
+                                                 },
+                                                 {
+                                                     "condition":  "q.block_state(\u0027emomcemczhshjbl:ctm_index\u0027) == 0",
+                                                     "components":  {
+                                                                        "minecraft:material_instances":  {
+                                                                                                             "*":  {
+                                                                                                                       "texture":  "mg_crystal_leaded_glass_pane_ctm_0",
+                                                                                                                       "render_method":  "blend",
+                                                                                                                       "face_dimming":  false,
+                                                                                                                       "ambient_occlusion":  false
+                                                                                                                   }
+                                                                                                         },
+                                                                        "minecraft:geometry":  {
+                                                                                                   "identifier":  "geometry.emomcemczhshjbl.medieval_glass_pane",
+                                                                                                   "bone_visibility":  {
+                                                                                                                           "edge_top":  true,
+                                                                                                                           "edge_right":  true,
+                                                                                                                           "edge_bottom":  true,
+                                                                                                                           "edge_left":  true
+                                                                                                                       }
+                                                                                               }
+                                                                    }
+                                                 },
+                                                 {
+                                                     "condition":  "q.block_state(\u0027emomcemczhshjbl:ctm_index\u0027) == 1",
+                                                     "components":  {
+                                                                        "minecraft:material_instances":  {
+                                                                                                             "*":  {
+                                                                                                                       "texture":  "mg_crystal_leaded_glass_pane_ctm_1",
+                                                                                                                       "render_method":  "blend",
+                                                                                                                       "face_dimming":  false,
+                                                                                                                       "ambient_occlusion":  false
+                                                                                                                   }
+                                                                                                         },
+                                                                        "minecraft:geometry":  {
+                                                                                                   "identifier":  "geometry.emomcemczhshjbl.medieval_glass_pane",
+                                                                                                   "bone_visibility":  {
+                                                                                                                           "edge_top":  true,
+                                                                                                                           "edge_right":  true,
+                                                                                                                           "edge_bottom":  false,
+                                                                                                                           "edge_left":  true
+                                                                                                                       }
+                                                                                               }
+                                                                    }
+                                                 },
+                                                 {
+                                                     "condition":  "q.block_state(\u0027emomcemczhshjbl:ctm_index\u0027) == 2",
+                                                     "components":  {
+                                                                        "minecraft:material_instances":  {
+                                                                                                             "*":  {
+                                                                                                                       "texture":  "mg_crystal_leaded_glass_pane_ctm_2",
+                                                                                                                       "render_method":  "blend",
+                                                                                                                       "face_dimming":  false,
+                                                                                                                       "ambient_occlusion":  false
+                                                                                                                   }
+                                                                                                         },
+                                                                        "minecraft:geometry":  {
+                                                                                                   "identifier":  "geometry.emomcemczhshjbl.medieval_glass_pane",
+                                                                                                   "bone_visibility":  {
+                                                                                                                           "edge_top":  false,
+                                                                                                                           "edge_right":  true,
+                                                                                                                           "edge_bottom":  false,
+                                                                                                                           "edge_left":  true
+                                                                                                                       }
+                                                                                               }
+                                                                    }
+                                                 },
+                                                 {
+                                                     "condition":  "q.block_state(\u0027emomcemczhshjbl:ctm_index\u0027) == 3",
+                                                     "components":  {
+                                                                        "minecraft:material_instances":  {
+                                                                                                             "*":  {
+                                                                                                                       "texture":  "mg_crystal_leaded_glass_pane_ctm_3",
+                                                                                                                       "render_method":  "blend",
+                                                                                                                       "face_dimming":  false,
+                                                                                                                       "ambient_occlusion":  false
+                                                                                                                   }
+                                                                                                         },
+                                                                        "minecraft:geometry":  {
+                                                                                                   "identifier":  "geometry.emomcemczhshjbl.medieval_glass_pane",
+                                                                                                   "bone_visibility":  {
+                                                                                                                           "edge_top":  false,
+                                                                                                                           "edge_right":  true,
+                                                                                                                           "edge_bottom":  true,
+                                                                                                                           "edge_left":  true
+                                                                                                                       }
+                                                                                               }
+                                                                    }
+                                                 }
+                                             ]
+                        }
+}

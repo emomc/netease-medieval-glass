@@ -1,0 +1,43 @@
+{
+    "format_version":  "1.20.10",
+    "minecraft:recipe_shaped":  {
+                                    "description":  {
+                                                        "identifier":  "emomcemczhshjbl:pink_leaded_glass_pane"
+                                                    },
+                                    "tags":  [
+                                                 "crafting_table"
+                                             ],
+                                    "group":  "leaded_colored_glass",
+                                    "unlock":  [
+                                                   {
+                                                       "item":  "minecraft:glass_pane"
+                                                   },
+                                                   {
+                                                       "item":  "minecraft:iron_ingot"
+                                                   },
+                                                   {
+                                                       "item":  "minecraft:pink_dye"
+                                                   }
+                                               ],
+                                    "pattern":  [
+                                                    "+X+",
+                                                    "X#X",
+                                                    "+X+"
+                                                ],
+                                    "key":  {
+                                                "#":  {
+                                                          "item":  "minecraft:glass_pane"
+                                                      },
+                                                "X":  {
+                                                          "item":  "minecraft:iron_ingot"
+                                                      },
+                                                "+":  {
+                                                          "item":  "minecraft:pink_dye"
+                                                      }
+                                            },
+                                    "result":  {
+                                                   "item":  "emomcemczhshjbl:pink_leaded_glass_pane",
+                                                   "count":  1
+                                               }
+                                }
+}
